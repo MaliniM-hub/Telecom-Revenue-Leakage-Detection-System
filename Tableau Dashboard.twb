@@ -1,0 +1,2008 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0109.0333                               -->
+<workbook original-version='18.1' source-build='2025.3.2 (20253.26.0109.0333)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Telecom Customers Churn' inline='true' name='federated.1a21zp31jbo35q14poza70l0bhmj' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Telecom Customers Churn' name='textscan.0thb1ou1p5l6jb1873txe18o5t0c'>
+            <connection class='textscan' directory='C:/Users/MALINI M/OneDrive/Desktop' filename='Telecom Customers Churn.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0thb1ou1p5l6jb1873txe18o5t0c' name='Telecom Customers Churn.csv' table='[Telecom Customers Churn#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='customerID' ordinal='0' />
+            <column datatype='string' name='gender' ordinal='1' />
+            <column datatype='integer' name='SeniorCitizen' ordinal='2' />
+            <column datatype='string' name='Partner' ordinal='3' />
+            <column datatype='string' name='Dependents' ordinal='4' />
+            <column datatype='integer' name='tenure' ordinal='5' />
+            <column datatype='string' name='PhoneService' ordinal='6' />
+            <column datatype='string' name='MultipleLines' ordinal='7' />
+            <column datatype='string' name='InternetService' ordinal='8' />
+            <column datatype='string' name='OnlineSecurity' ordinal='9' />
+            <column datatype='string' name='OnlineBackup' ordinal='10' />
+            <column datatype='string' name='DeviceProtection' ordinal='11' />
+            <column datatype='string' name='TechSupport' ordinal='12' />
+            <column datatype='string' name='StreamingTV' ordinal='13' />
+            <column datatype='string' name='StreamingMovies' ordinal='14' />
+            <column datatype='string' name='Contract' ordinal='15' />
+            <column datatype='string' name='PaperlessBilling' ordinal='16' />
+            <column datatype='string' name='PaymentMethod' ordinal='17' />
+            <column datatype='real' name='MonthlyCharges' ordinal='18' />
+            <column datatype='real' name='TotalCharges' ordinal='19' />
+            <column datatype='string' name='Churn' ordinal='20' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customerID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customerID]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>customerID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SeniorCitizen</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SeniorCitizen]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>SeniorCitizen</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Partner</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Partner]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>Partner</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dependents</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Dependents]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>Dependents</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tenure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tenure]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>tenure</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhoneService</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PhoneService]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>PhoneService</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MultipleLines</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[MultipleLines]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>MultipleLines</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InternetService</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[InternetService]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>InternetService</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineSecurity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineSecurity]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>OnlineSecurity</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineBackup</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineBackup]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>OnlineBackup</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DeviceProtection</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DeviceProtection]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>DeviceProtection</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TechSupport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[TechSupport]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>TechSupport</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingTV</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingTV]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>StreamingTV</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingMovies</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingMovies]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>StreamingMovies</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Contract</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Contract]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>Contract</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaperlessBilling</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaperlessBilling]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>PaperlessBilling</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaymentMethod</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaymentMethod]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>PaymentMethod</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MonthlyCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MonthlyCharges]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>MonthlyCharges</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TotalCharges]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>TotalCharges</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Churn</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Churn]</local-name>
+            <parent-name>[Telecom Customers Churn.csv]</parent-name>
+            <remote-alias>Churn</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Risk Percentage' datatype='real' name='[Calculation_0810652553224192]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [Calculation_1446719351570433] != &quot;Normal&quot; THEN 1 END)&#13;&#10;/ COUNT([customerID])' />
+      </column>
+      <column caption='TotalCharges_Clean' datatype='real' name='[Calculation_1446719350628352]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IFNULL([TotalCharges], 0)' />
+      </column>
+      <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Revenue at Risk' datatype='real' name='[Calculation_1446719375364098]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Calculation_1446719351570433] != &quot;Normal&quot; THEN [MonthlyCharges]&#13;&#10;ELSE 0&#13;&#10;END' />
+      </column>
+      <column datatype='string' datatype-customized='true' name='[Contract]' role='dimension' type='nominal' />
+      <column caption='Device Protection' datatype='string' name='[DeviceProtection]' role='dimension' type='nominal' />
+      <column caption='Internet Service' datatype='string' name='[InternetService]' role='dimension' type='nominal' />
+      <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+      <column caption='Multiple Lines' datatype='string' name='[MultipleLines]' role='dimension' type='nominal' />
+      <column caption='Online Backup' datatype='string' name='[OnlineBackup]' role='dimension' type='nominal' />
+      <column caption='Online Security' datatype='string' name='[OnlineSecurity]' role='dimension' type='nominal' />
+      <column caption='Paperless Billing' datatype='string' name='[PaperlessBilling]' role='dimension' type='nominal' />
+      <column caption='Payment Method' datatype='string' name='[PaymentMethod]' role='dimension' type='nominal' />
+      <column caption='Phone Service' datatype='string' name='[PhoneService]' role='dimension' type='nominal' />
+      <column caption='Senior Citizen' datatype='integer' name='[SeniorCitizen]' role='measure' type='quantitative' />
+      <column caption='Streaming Movies' datatype='string' name='[StreamingMovies]' role='dimension' type='nominal' />
+      <column caption='Streaming TV' datatype='string' name='[StreamingTV]' role='dimension' type='nominal' />
+      <column caption='Tech Support' datatype='string' name='[TechSupport]' role='dimension' type='nominal' />
+      <column caption='Total Charges' datatype='real' name='[TotalCharges]' role='measure' type='quantitative' />
+      <column caption='Telecom Customers Churn.csv' datatype='table' name='[__tableau_internal_object_id__].[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]' role='measure' type='quantitative' />
+      <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+      <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/MALINI~1/AppData/Local/Temp/TableauTemp/#TableauTemp_13wz5ug1r0w6q71336bwm1wqycra.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='02/09/2026 05:40:10 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>customerID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customerID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customerID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7043</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SeniorCitizen</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[SeniorCitizen]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SeniorCitizen</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Partner</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Partner]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Partner</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Dependents</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Dependents]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Dependents</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tenure</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[tenure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tenure</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>73</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PhoneService</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PhoneService]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PhoneService</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MultipleLines</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[MultipleLines]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MultipleLines</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>InternetService</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[InternetService]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>InternetService</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OnlineSecurity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[OnlineSecurity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OnlineSecurity</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OnlineBackup</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[OnlineBackup]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OnlineBackup</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DeviceProtection</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DeviceProtection]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DeviceProtection</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TechSupport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[TechSupport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TechSupport</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>StreamingTV</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[StreamingTV]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>StreamingTV</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>StreamingMovies</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[StreamingMovies]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>StreamingMovies</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Contract</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Contract]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Contract</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PaperlessBilling</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PaperlessBilling]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PaperlessBilling</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PaymentMethod</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PaymentMethod]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PaymentMethod</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MonthlyCharges</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MonthlyCharges]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MonthlyCharges</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1383</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TotalCharges</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TotalCharges]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TotalCharges</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4976</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Churn</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Churn]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Churn</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Telecom Customers Churn.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_1446719351570433:nk]' type='palette'>
+            <map to='#59a14f'>
+              <bucket>&quot;Normal&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Under Billing Risk&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Over Billing Risk&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Telecom Customers Churn.csv' id='Telecom Customers Churn.csv_0A89E4EF742F478A9E74BB1739DE8FCA'>
+            <properties context=''>
+              <relation connection='textscan.0thb1ou1p5l6jb1873txe18o5t0c' name='Telecom Customers Churn.csv' table='[Telecom Customers Churn#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='customerID' ordinal='0' />
+                  <column datatype='string' name='gender' ordinal='1' />
+                  <column datatype='integer' name='SeniorCitizen' ordinal='2' />
+                  <column datatype='string' name='Partner' ordinal='3' />
+                  <column datatype='string' name='Dependents' ordinal='4' />
+                  <column datatype='integer' name='tenure' ordinal='5' />
+                  <column datatype='string' name='PhoneService' ordinal='6' />
+                  <column datatype='string' name='MultipleLines' ordinal='7' />
+                  <column datatype='string' name='InternetService' ordinal='8' />
+                  <column datatype='string' name='OnlineSecurity' ordinal='9' />
+                  <column datatype='string' name='OnlineBackup' ordinal='10' />
+                  <column datatype='string' name='DeviceProtection' ordinal='11' />
+                  <column datatype='string' name='TechSupport' ordinal='12' />
+                  <column datatype='string' name='StreamingTV' ordinal='13' />
+                  <column datatype='string' name='StreamingMovies' ordinal='14' />
+                  <column datatype='string' name='Contract' ordinal='15' />
+                  <column datatype='string' name='PaperlessBilling' ordinal='16' />
+                  <column datatype='string' name='PaymentMethod' ordinal='17' />
+                  <column datatype='real' name='MonthlyCharges' ordinal='18' />
+                  <column datatype='real' name='TotalCharges' ordinal='19' />
+                  <column datatype='string' name='Churn' ordinal='20' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name=' Risk Heatmap by Contract'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#bfc7d5' fontsize='16'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='string' datatype-customized='true' name='[Contract]' role='dimension' type='nominal' />
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[customerID]' derivation='Count' name='[cnt:customerID:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Contract]' derivation='None' name='[none:Contract:nk]' pivot='key' type='nominal' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Over Billing Risk&quot;' />
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Under Billing Risk&quot;' />
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Contract:nk]' direction='ASC' using='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]'>
+            <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Under Billing Risk&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </computed-sort>
+          <slices>
+            <column>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='cell-w' value='20' />
+            <format attr='cell-h' value='20' />
+            <format attr='cell' value='20' />
+            <format attr='cell-q' value='100' />
+            <format attr='width' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' value='395' />
+            <format attr='height' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Contract:nk]' value='39' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='22' />
+            <format attr='height' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' value='72' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' palette='orange_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7999999523162842' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Contract:nk]</rows>
+        <cols>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</cols>
+      </table>
+      <simple-id uuid='{F32E2983-096E-4A17-A591-30780B7F5CBD}' />
+    </worksheet>
+    <worksheet name='KPI - Total Revenue at Risk'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#bfc7d5' fontsize='16'>Total Revenue at Risk</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Revenue at Risk' datatype='real' name='[Calculation_1446719375364098]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Calculation_1446719351570433] != &quot;Normal&quot; THEN [MonthlyCharges]&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1446719375364098]' derivation='Sum' name='[sum:Calculation_1446719375364098:qk]' pivot='key' type='quantitative' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='color' scope='cols' value='#bfc7d5' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a21zp31jbo35q14poza70l0bhmj].[sum:Calculation_1446719375364098:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='15'>&lt;</run>
+                <run bold='true' fontsize='15'>[federated.1a21zp31jbo35q14poza70l0bhmj].[sum:Calculation_1446719375364098:qk]</run>
+                <run bold='true' fontsize='15'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{84FC7350-F6B4-4777-AD16-681C254BCEC3}' />
+    </worksheet>
+    <worksheet name='KPI Risk Percentage'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#bfc7d5'>Risk Percentage</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Percentage' datatype='real' name='[Calculation_0810652553224192]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [Calculation_1446719351570433] != &quot;Normal&quot; THEN 1 END)&#13;&#10;/ COUNT([customerID])' />
+            </column>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0810652553224192]' derivation='User' name='[usr:Calculation_0810652553224192:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='19' />
+            <format attr='text-format' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[usr:Calculation_0810652553224192:qk]' value='p0.0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a21zp31jbo35q14poza70l0bhmj].[usr:Calculation_0810652553224192:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='15'>&lt;</run>
+                <run bold='true' fontsize='15'>[federated.1a21zp31jbo35q14poza70l0bhmj].[usr:Calculation_0810652553224192:qk]</run>
+                <run bold='true' fontsize='15'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{8684D955-8C0A-4B5B-B3CB-F20B4EB13A8E}' />
+    </worksheet>
+    <worksheet name='KPI – Customers at Risk'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#bfc7d5' fontsize='16'>Customers at Risk</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[customerID]' derivation='Count' name='[cnt:customerID:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Over Billing Risk&quot;' />
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Under Billing Risk&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='38' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='14'>&lt;</run>
+                <run bold='true' fontsize='14'>[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]</run>
+                <run bold='true' fontsize='14'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{3E3DB75D-6491-45C5-A7B2-B7C57EA53479}' />
+    </worksheet>
+    <worksheet name='KPI – Total Customers'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#bfc7d5' fontsize='16'>Total Customers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column-instance column='[customerID]' derivation='Count' name='[cnt:customerID:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='14'>&lt;</run>
+                <run bold='true' fontsize='14'>[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]</run>
+                <run bold='true' fontsize='14'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A9A10D59-2F3D-43A2-AC11-1E22B044043A}' />
+    </worksheet>
+    <worksheet name='Revenue Impact by Risk Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#bfc7d5' fontsize='16'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Revenue at Risk' datatype='real' name='[Calculation_1446719375364098]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Calculation_1446719351570433] != &quot;Normal&quot; THEN [MonthlyCharges]&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1446719375364098]' derivation='Sum' name='[sum:Calculation_1446719375364098:qk]' pivot='key' type='quantitative' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Over Billing Risk&quot;' />
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Under Billing Risk&quot;' />
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' direction='DESC' using='[federated.1a21zp31jbo35q14poza70l0bhmj].[sum:Calculation_1446719375364098:qk]' />
+          <slices>
+            <column>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' value='30' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</rows>
+        <cols>[federated.1a21zp31jbo35q14poza70l0bhmj].[sum:Calculation_1446719375364098:qk]</cols>
+      </table>
+      <simple-id uuid='{A51076F8-D12F-4EE2-8FAE-DD8C293C50BD}' />
+    </worksheet>
+    <worksheet name='Risk Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#bfc7d5' fontsize='16'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[customerID]' derivation='Count' name='[cnt:customerID:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</rows>
+        <cols>[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]</cols>
+      </table>
+      <simple-id uuid='{E9496026-0B88-4062-889E-0FC25A701C3A}' />
+    </worksheet>
+    <worksheet name='Risk Pattern Scatter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#bfc7d5' fontsize='16'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Telecom Customers Churn' name='federated.1a21zp31jbo35q14poza70l0bhmj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a21zp31jbo35q14poza70l0bhmj'>
+            <column caption='Risk Category' datatype='string' name='[Calculation_1446719351570433]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [MonthlyCharges] &lt; 40 AND [tenure] &gt; 12 THEN &quot;Under Billing Risk&quot;&#13;&#10;ELSEIF [MonthlyCharges] &gt; 90 AND [tenure] &lt; 6 THEN &quot;Over Billing Risk&quot;&#13;&#10;ELSE &quot;Normal&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' datatype-customized='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[MonthlyCharges]' derivation='Avg' name='[avg:MonthlyCharges:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[tenure]' derivation='Avg' name='[avg:tenure:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1446719351570433]' derivation='None' name='[none:Calculation_1446719351570433:nk]' pivot='key' type='nominal' />
+            <column-instance column='[customerID]' derivation='None' name='[none:customerID:nk]' pivot='key' type='nominal' />
+            <column caption='Tenure' datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Over Billing Risk&quot;' />
+              <groupfilter function='member' level='[none:Calculation_1446719351570433:nk]' member='&quot;Under Billing Risk&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]</column>
+          </slices>
+          <aggregation value='false' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' domain-expand='false' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[avg:MonthlyCharges:qk]' field-type='quantitative' max='144.99953553659998' min='16.583332282964882' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' domain-expand='false' field='[federated.1a21zp31jbo35q14poza70l0bhmj].[avg:tenure:qk]' field-type='quantitative' max='90.391542408157164' min='-6.6331657357416987' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' />
+              <lod column='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:customerID:nk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.1a21zp31jbo35q14poza70l0bhmj].[avg:tenure:qk]</rows>
+        <cols>[federated.1a21zp31jbo35q14poza70l0bhmj].[avg:MonthlyCharges:qk]</cols>
+      </table>
+      <simple-id uuid='{BCF3EBC0-E14E-44C3-B4E1-F1EFE2CA9369}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontname='Segoe UI Bold' fontsize='22'>Telecom Revenue Leakage &amp; Risk Dashboard</run>
+            <run fontalignment='1'>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#1e1e2f' />
+        </style-rule>
+        <style-rule element='dash-title'>
+          <format attr='color' value='#ffffff' />
+        </style-rule>
+        <style-rule element='dash-text'>
+          <format attr='color' value='#f5f5f5' />
+        </style-rule>
+      </style>
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' preset-index='17' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='12' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98222' id='15' param='vert' type-v2='layout-flow' w='98666' x='667' y='889'>
+            <zone fixed-size='33' h='4556' id='16' is-fixed='true' type-v2='title' w='98666' x='667' y='889'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone fixed-size='842' h='93556' id='13' is-fixed='true' type-v2='layout-basic' w='98666' x='667' y='5445'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='background-color' value='#1e1e2f' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='11444' id='3' name='KPI – Total Customers' w='23011' x='599' y='5556' />
+        <zone h='11556' id='4' name='KPI – Customers at Risk' w='23610' x='25150' y='5556' />
+        <zone h='11778' id='5' name='KPI - Total Revenue at Risk' w='23833' x='50167' y='5556' />
+        <zone h='11667' id='6' name='KPI Risk Percentage' w='23250' x='75917' y='5778' />
+        <zone h='22000' id='7' name='Risk Distribution' w='47917' x='833' y='18000' />
+        <zone h='25778' id='8' name='Revenue Impact by Risk Type' w='47667' x='50917' y='18222' />
+        <zone h='26222' id='9' name=' Risk Heatmap by Contract' w='98750' x='750' y='39444' />
+        <zone h='34222' id='10' name='Risk Pattern Scatter' w='98631' x='513' y='65222' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontname='Segoe UI Bold' fontsize='22'>Telecom Revenue Leakage &amp; Risk Dashboard</run>
+                <run fontalignment='1'>Æ&#10;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='26' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='25' param='vert' type-v2='layout-flow' w='98666' x='667' y='889'>
+                <zone fixed-size='33' h='4556' id='16' type-v2='title' w='98666' x='667' y='889'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='103' h='11444' id='3' is-fixed='true' name='KPI – Total Customers' w='23011' x='599' y='5556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='104' h='11556' id='4' is-fixed='true' name='KPI – Customers at Risk' w='23610' x='25150' y='5556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='106' h='11778' id='5' is-fixed='true' name='KPI - Total Revenue at Risk' w='23833' x='50167' y='5556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='105' h='11667' id='6' is-fixed='true' name='KPI Risk Percentage' w='23250' x='75917' y='5778'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='22000' id='7' is-fixed='true' name='Risk Distribution' w='47917' x='833' y='18000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='232' h='25778' id='8' is-fixed='true' name='Revenue Impact by Risk Type' w='47667' x='50917' y='18222'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='236' h='26222' id='9' is-fixed='true' name=' Risk Heatmap by Contract' w='98750' x='750' y='39444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='34222' id='10' is-fixed='true' name='Risk Pattern Scatter' w='98631' x='513' y='65222'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{E50AF7C4-3375-4988-80DE-B48F7E595B50}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='KPI – Total Customers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{53DDED73-AC2B-46D2-8A1B-47EBC371E848}' />
+    </window>
+    <window class='worksheet' name='KPI – Customers at Risk'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{706C47B1-058C-4ED0-B363-D70C6DF57901}' />
+    </window>
+    <window class='worksheet' name='Risk Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DD78AA46-2FBE-41EA-B685-EB74EF8204C6}' />
+    </window>
+    <window class='worksheet' name='Revenue Impact by Risk Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{51C107BC-33C8-434D-939F-C2130EE73CB5}' />
+    </window>
+    <window class='worksheet' name=' Risk Heatmap by Contract'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1a21zp31jbo35q14poza70l0bhmj].[cnt:customerID:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{23BB6A2A-C064-4B04-B3DE-855DFDCBBC30}' />
+    </window>
+    <window class='worksheet' name='Risk Pattern Scatter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a21zp31jbo35q14poza70l0bhmj].[none:Calculation_1446719351570433:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{575909A1-411B-47BF-B0A6-1DCEA60C8D95}' />
+    </window>
+    <window class='worksheet' name='KPI - Total Revenue at Risk'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F5BF15D5-00AE-4B77-B06E-13F0C3CF7536}' />
+    </window>
+    <window class='worksheet' name='KPI Risk Percentage'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9F13CE27-5F51-413F-9552-FD2CB0768723}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name=' Risk Heatmap by Contract'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Total Revenue at Risk'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Risk Percentage'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI – Customers at Risk'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI – Total Customers'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Revenue Impact by Risk Type' />
+        <viewpoint name='Risk Distribution' />
+        <viewpoint name='Risk Pattern Scatter'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{A823550A-8B66-4EB9-8394-3F3014B67422}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
